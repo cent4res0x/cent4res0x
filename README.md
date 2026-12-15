@@ -45,3 +45,21 @@ To become a skilled developer and create useful, creative projects.
 ---
 
 **Thanks for visiting my profile!** ⭐
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cent4res0x&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cent4res0x&layout=compact&theme=tokyonight)
+
+---
+
+### 🎯 My Developer Journey
+
+- 🌱 Learning C# and JavaScript.
+- 🎮 Exploring Game Development.
+- 💻 Building personal projects.
+- 🚀 Improving my coding skills.
+
+**Thanks for visiting my profile! ⭐**
