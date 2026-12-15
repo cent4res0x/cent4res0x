@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi there, I'm cent4res0x
 
-<!--
-**cent4res0x/cent4res0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Developer | Indonesia
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner developer passionate about programming, technology, and game development.
+
+### 🚀 About Me
+- 🌱 Currently learning C# and JavaScript.
+- 🎮 Interested in Game Development.
+- 💡 Exploring new technologies.
+- 🔭 Working on personal coding projects.
+
+### 🛠️ Technologies I'm Learning
+- C#
+- JavaScript
+- HTML & CSS
+
+### 🎯 My Goal
+To become a skilled developer and create useful, creative projects.
+
+---
+
+**"Keep Learning. Keep Building. Keep Improving."**
