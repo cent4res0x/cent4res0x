@@ -23,3 +23,25 @@ To become a skilled developer and create useful, creative projects.
 ---
 
 **"Keep Learning. Keep Building. Keep Improving."**
+---
+
+### ⚡ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,js,html,css,git,github,vscode" />
+</p>
+
+### 📊 Developer Journey
+
+- 🌱 Learning something new every day.
+- 💻 Building personal projects.
+- 🎮 Exploring game development.
+- 🚀 Improving my programming skills.
+
+### 📫 Connect With Me
+
+- GitHub: [@cent4res0x](https://github.com/cent4res0x)
+
+---
+
+**Thanks for visiting my profile!** ⭐
